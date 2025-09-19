@@ -40,7 +40,7 @@ public abstract class Fish {
     }
 
     public enum FoodType {
-        FISH, FOOD, NONE;
+        FISH, FOOD, NONE
     }
 
     public abstract boolean canReproduceWith(Fish other);
