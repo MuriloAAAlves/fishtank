@@ -12,7 +12,7 @@ public class SimulationConfig {
     public CommandLineRunner initiateSimulation(FishtankService fishtankService) {
         return args -> {
             System.out.println("####################################");
-            System.out.println("# Simulação do Aquário Iniciada! #");
+            System.out.println("# Simulação do Aquario Iniciada! #");
             System.out.println("####################################");
             fishtankService.initiateSimulation();
         };

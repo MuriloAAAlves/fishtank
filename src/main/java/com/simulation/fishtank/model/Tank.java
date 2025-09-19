@@ -60,7 +60,7 @@ public class Tank {
                  if(Objects.equals(fish.getSpecies(), "CLOCKWORK")) {
                      System.out.printf("O peixe mecanico %s rangeu bruscamente.\n", fish.getName());
                      continue;
-                 };
+                 }
                  Optional<Fish> partner = findPartner(fish);
                  partner.ifPresent(p -> {
                      try {

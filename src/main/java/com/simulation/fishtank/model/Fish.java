@@ -1,10 +1,8 @@
 package com.simulation.fishtank.model;
 
-import lombok.Builder;
 import lombok.Getter;
 import lombok.Setter;
 
-import java.util.Objects;
 import java.util.Random;
 
 @Getter
@@ -13,7 +11,7 @@ public abstract class Fish {
     private Integer food = 99;
     private FoodType foodType;
     private double swimDepth;
-    private int minTemp = 0;
+    private int minTemp;
     private String species;
     private Gender gender;
     private String name;
@@ -43,15 +41,6 @@ public abstract class Fish {
 
     public enum FoodType {
         FISH, FOOD, NONE;
-
-        public static FoodType fromString(String value){
-            if(value == null) return null;
-            try {
-                return FoodType.valueOf(value.toUpperCase());
-            } catch (IllegalArgumentException e) {
-                return null;
-            }
-        }
     }
 
     public abstract boolean canReproduceWith(Fish other);

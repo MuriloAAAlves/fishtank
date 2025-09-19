@@ -10,6 +10,7 @@ import jakarta.annotation.PreDestroy;
 import lombok.Getter;
 import org.springframework.stereotype.Service;
 
+import java.util.Objects;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
@@ -54,8 +55,8 @@ public class FishtankService {
     public void getStatus(){
         System.out.println("\n-------");
         for(Fish fish : fishtank.getFishes()){
-            String foodLevel = "";
-            if(fish.getSpecies() == "CLOCKWORK"){
+            String foodLevel;
+            if(Objects.equals(fish.getSpecies(), "CLOCKWORK")){
                 foodLevel = "Null";
             } else {
                 foodLevel = fish.getFood().toString();
